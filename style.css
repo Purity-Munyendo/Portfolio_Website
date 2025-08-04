@@ -1,6 +1,13 @@
 /* Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
 
+
+section {
+  scroll-margin-top: 30px; /* Adjust 70px if your navbar is taller/shorter */
+  padding-top: 20px;
+}
+
+
 :root {
   --primary: #1e2a78;
   --accent: #6ec1e4;
@@ -20,10 +27,14 @@ body {
 }
 
 header {
+  scroll-margin-top: 20;
+  padding-top: 10px;
+  display: block;
   text-align: center;
-  padding: 3rem 1rem 1.5rem;
+  padding: 1rem 1rem 5.5rem;
   background: linear-gradient(135deg, var(--primary) 60%, var(--accent));
   color: var(--white);
+  
 }
 
 .profile-pic {
@@ -78,6 +89,7 @@ section {
   box-shadow: var(--shadow);
   border-radius: 1rem;
   padding: 2rem 1.5rem;
+  padding-bottom: 3rem;
 }
 
 ul.grid, ul.tags, ul.badges {
@@ -105,7 +117,8 @@ ul.grid li, ul.tags li, ul.badges li {
   padding: 1.2rem 1rem;
   margin-bottom: 1.2rem;
   transition: transform 0.18s;
-}
+  flex-shrink:  0;
+} 
 .job:hover, .project:hover {
   transform: translateY(-4px) scale(1.02);
 }
